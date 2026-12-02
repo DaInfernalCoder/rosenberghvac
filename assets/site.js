@@ -1,0 +1,1 @@
+document.querySelectorAll('.nav-toggle').forEach(function(b){b.addEventListener('click',function(){var n=document.getElementById('site-nav');var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)})});
