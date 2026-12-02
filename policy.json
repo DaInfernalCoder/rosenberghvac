@@ -1,0 +1,148 @@
+{
+  "config": {
+    "cleanUrls": true,
+    "trailingSlash": true,
+    "headers": [
+      {
+        "source": "/(.*)",
+        "headers": [
+          {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "DENY"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; media-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'; upgrade-insecure-requests"
+          }
+        ]
+      }
+    ],
+    "redirects": []
+  },
+  "domains": [
+    {
+      "name": "www.rosenberghvac.us",
+      "apexName": "rosenberghvac.us",
+      "redirect": "rosenberghvac.us",
+      "redirectStatusCode": 308,
+      "verified": true
+    },
+    {
+      "name": "rosenberghvac.us",
+      "apexName": "rosenberghvac.us",
+      "redirect": null,
+      "redirectStatusCode": null,
+      "verified": true
+    }
+  ],
+  "files": [
+    "/about/index.html",
+    "/apple-touch-icon.png",
+    "/assets/ac-installation-1200.webp",
+    "/assets/ac-installation-1800.webp",
+    "/assets/ac-installation-640.webp",
+    "/assets/ac-installation.jpg",
+    "/assets/ac-maintenance-1200.webp",
+    "/assets/ac-maintenance-1800.webp",
+    "/assets/ac-maintenance-640.webp",
+    "/assets/ac-maintenance.jpg",
+    "/assets/ac-repair-1200.webp",
+    "/assets/ac-repair-1800.webp",
+    "/assets/ac-repair-640.webp",
+    "/assets/ac-repair.jpg",
+    "/assets/duct-services-1200.webp",
+    "/assets/duct-services-1800.webp",
+    "/assets/duct-services-640.webp",
+    "/assets/duct-services.jpg",
+    "/assets/favicon.svg",
+    "/assets/g-gauges-1200.webp",
+    "/assets/g-gauges-1800.webp",
+    "/assets/g-gauges-640.webp",
+    "/assets/g-gauges.jpg",
+    "/assets/heating-repair-1200.webp",
+    "/assets/heating-repair-1800.webp",
+    "/assets/heating-repair-640.webp",
+    "/assets/heating-repair.jpg",
+    "/assets/hero-1200.webp",
+    "/assets/hero-1800.webp",
+    "/assets/hero-640.webp",
+    "/assets/hero.jpg",
+    "/assets/loc-needville-1200.webp",
+    "/assets/loc-needville-1800.webp",
+    "/assets/loc-needville-640.webp",
+    "/assets/loc-needville.jpg",
+    "/assets/loc-richmond-1200.webp",
+    "/assets/loc-richmond-1800.webp",
+    "/assets/loc-richmond-640.webp",
+    "/assets/loc-richmond.jpg",
+    "/assets/loc-rosenberg-1200.webp",
+    "/assets/loc-rosenberg-1800.webp",
+    "/assets/loc-rosenberg-640.webp",
+    "/assets/loc-rosenberg.jpg",
+    "/assets/loc-sugarland-1200.webp",
+    "/assets/loc-sugarland-1800.webp",
+    "/assets/loc-sugarland-640.webp",
+    "/assets/loc-sugarland.jpg",
+    "/assets/logo-1200.png",
+    "/assets/logo.svg",
+    "/assets/site.css",
+    "/assets/site.js",
+    "/blog/heat-pump-or-furnace-gulf-coast/index.html",
+    "/blog/index.html",
+    "/blog/signs-your-ac-will-fail-this-summer/index.html",
+    "/blog/what-a-tune-up-should-include/index.html",
+    "/blog/why-your-ac-drips-and-what-to-do/index.html",
+    "/contact/index.html",
+    "/faq/index.html",
+    "/favicon.ico",
+    "/gallery/index.html",
+    "/index.html",
+    "/llms.txt",
+    "/locations/index.html",
+    "/locations/needville-tx/ac-installation-needville/index.html",
+    "/locations/needville-tx/ac-maintenance-needville/index.html",
+    "/locations/needville-tx/ac-repair-needville/index.html",
+    "/locations/needville-tx/duct-services-needville/index.html",
+    "/locations/needville-tx/heating-repair-needville/index.html",
+    "/locations/needville-tx/index.html",
+    "/locations/richmond-tx/ac-installation-richmond/index.html",
+    "/locations/richmond-tx/ac-maintenance-richmond/index.html",
+    "/locations/richmond-tx/ac-repair-richmond/index.html",
+    "/locations/richmond-tx/duct-services-richmond/index.html",
+    "/locations/richmond-tx/heating-repair-richmond/index.html",
+    "/locations/richmond-tx/index.html",
+    "/locations/rosenberg-tx/ac-installation-rosenberg/index.html",
+    "/locations/rosenberg-tx/ac-maintenance-rosenberg/index.html",
+    "/locations/rosenberg-tx/ac-repair-rosenberg/index.html",
+    "/locations/rosenberg-tx/duct-services-rosenberg/index.html",
+    "/locations/rosenberg-tx/heating-repair-rosenberg/index.html",
+    "/locations/rosenberg-tx/index.html",
+    "/locations/sugar-land-tx/ac-installation-sugar-land/index.html",
+    "/locations/sugar-land-tx/ac-maintenance-sugar-land/index.html",
+    "/locations/sugar-land-tx/ac-repair-sugar-land/index.html",
+    "/locations/sugar-land-tx/duct-services-sugar-land/index.html",
+    "/locations/sugar-land-tx/heating-repair-sugar-land/index.html",
+    "/locations/sugar-land-tx/index.html",
+    "/reviews/index.html",
+    "/robots.txt",
+    "/services/ac-installation/index.html",
+    "/services/ac-maintenance/index.html",
+    "/services/ac-repair/index.html",
+    "/services/duct-services/index.html",
+    "/services/heating-repair/index.html",
+    "/services/index.html",
+    "/sitemap.xml"
+  ]
+}

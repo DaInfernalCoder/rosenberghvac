@@ -1,0 +1,11 @@
+.env*
+.DS_Store
+__pycache__/
+logo/
+cover-photos/
+business-photos/
+GMB-INFO.txt
+GMB-HANDOFF.md
+SOURCES.txt
+SOURCES.md
+site-config.json
